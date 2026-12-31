@@ -1,0 +1,100 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				114,
+				-231
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				136,
+				-156
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				136,
+				8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				-5,
+				-50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				50,
+				-130
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				274,
+				78
+			],
+			"anim": "Gonna",
+			"fps": 24,
+			"name": "IMGONNA",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				140,
+				31
+			],
+			"anim": "hey",
+			"fps": 24,
+			"name": "HAHAH",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Grimbito",
+	"position": [
+		100,
+		150
+	],
+	"healthicon": "Grimbo",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		88,
+		183
+	],
+	"camera_position": [
+		-160,
+		140
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

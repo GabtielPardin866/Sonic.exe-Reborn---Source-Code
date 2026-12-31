@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				2,
+				-7
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Sonic_EXE_Pixel Sonic_EXE_Pixel NOTE DOWN"
+		},
+		{
+			"offsets": [
+				-24,
+				-7
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Sonic_EXE_Pixel Sonic_EXE_Pixel NOTE LEFT"
+		},
+		{
+			"offsets": [
+				-18,
+				2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Sonic_EXE_Pixel NOTE UP"
+		},
+		{
+			"offsets": [
+				-45,
+				2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Sonic_EXE_Pixel NOTE RIGHT"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				2,
+				2
+			],
+			"anim": "idle",
+			"fps": 6,
+			"name": "Sonic_EXE_Pixel idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/omt_Pixel",
+	"position": [
+		137,
+		370
+	],
+	"healthicon": "omt_Pixel",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		194
+	],
+	"camera_position": [
+		-290,
+		-230
+	],
+	"sing_duration": 6.1,
+	"scale": 8.49999999999999
+}

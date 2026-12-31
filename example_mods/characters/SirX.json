@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				431,
+				646
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle instancia"
+		},
+		{
+			"offsets": [
+				459,
+				713
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up instancia"
+		},
+		{
+			"offsets": [
+				284,
+				549
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Símbolo 9 instancia"
+		},
+		{
+			"offsets": [
+				546,
+				631
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left instancia"
+		},
+		{
+			"offsets": [
+				469,
+				526
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down instancia"
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/sirx",
+	"position": [
+		470,
+		580
+	],
+	"healthicon": "SC",
+	"flip_x": false,
+	"healthbar_colors": [
+		19,
+		79,
+		170
+	],
+	"camera_position": [
+		-460,
+		-650
+	],
+	"sing_duration": 4,
+	"scale": 1.2
+}

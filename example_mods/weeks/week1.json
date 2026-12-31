@@ -1,0 +1,41 @@
+{
+	"storyName": "Xeno time",
+	"difficulties": "Hard",
+	"hideFreeplay": false,
+	"weekBackground": "luis",
+	"weekBefore": "tutorial",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"Too-slow",
+			"sonicexe",
+			[
+				6,
+				0,
+				113
+			]
+		],
+		[
+			"you-cant-run",
+			"ycr",
+			[
+				86,
+				13,
+				33
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "IAMGOD"
+}

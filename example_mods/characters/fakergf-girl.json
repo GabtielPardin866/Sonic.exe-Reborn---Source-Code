@@ -1,0 +1,109 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				690,
+				570
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "faker GF left"
+		},
+		{
+			"offsets": [
+				690,
+				570
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "faker GF down"
+		},
+		{
+			"offsets": [
+				690,
+				570
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "faker GF up"
+		},
+		{
+			"offsets": [
+				690,
+				570
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "faker GF right"
+		},
+		{
+			"offsets": [
+				690,
+				570
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8
+			],
+			"name": "faker GF idle bop left"
+		},
+		{
+			"offsets": [
+				690,
+				570
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8
+			],
+			"name": "faker GF idle bop right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/faker_GF",
+	"position": [
+		60,
+		-30
+	],
+	"healthicon": "girl",
+	"flip_x": false,
+	"healthbar_colors": [
+		83,
+		0,
+		39
+	],
+	"camera_position": [
+		-100,
+		50
+	],
+	"sing_duration": 4,
+	"scale": 0.4
+}

@@ -1,0 +1,77 @@
+{
+	"storyName": "One more Time",
+	"difficulties": "Hard",
+	"hideFreeplay": false,
+	"weekBackground": "Satan",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "week3",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"Funkcraft",
+			"sonicMC",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"grimber",
+			"grimbo",
+			[
+				6,
+				0,
+				73
+			]
+		],
+		[
+			"midnight-fright",
+			"sc",
+			[
+				66,
+				53,
+				253
+			]
+		],
+		[
+			"stardust-speeding",
+			"MS_pixel",
+			[
+				26,
+				13,
+				173
+			]
+		],
+		[
+			"sleepless",
+			"bal",
+			[
+				66,
+				193,
+				155
+			]
+		],
+		[
+			"milk",
+			"sunky",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "WAZZAAA",
+	"hiddenUntilUnlocked": true
+}

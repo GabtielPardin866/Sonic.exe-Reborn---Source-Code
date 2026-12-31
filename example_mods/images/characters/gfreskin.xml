@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gfreskin.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="danceleft0000" x="921" y="0" width="847" height="1516" frameX="-598" frameY="-301" frameWidth="2048" frameHeight="2048"/>
+	<SubTexture name="danceleft0001" x="921" y="1516" width="832" height="1525" frameX="-610" frameY="-291" frameWidth="2048" frameHeight="2048"/>
+	<SubTexture name="danceleft0002" x="1768" y="0" width="808" height="1542" frameX="-629" frameY="-274" frameWidth="2048" frameHeight="2048"/>
+	<SubTexture name="danceleft0003" x="1768" y="0" width="808" height="1542" frameX="-629" frameY="-274" frameWidth="2048" frameHeight="2048"/>
+	<SubTexture name="danceright0000" x="1768" y="1542" width="774" height="1520" frameX="-671" frameY="-297" frameWidth="2048" frameHeight="2048"/>
+	<SubTexture name="danceright0001" x="2576" y="1542" width="791" height="1532" frameX="-646" frameY="-284" frameWidth="2048" frameHeight="2048"/>
+	<SubTexture name="danceright0002" x="2576" y="0" width="808" height="1542" frameX="-629" frameY="-274" frameWidth="2048" frameHeight="2048"/>
+	<SubTexture name="danceright0003" x="2576" y="0" width="808" height="1542" frameX="-629" frameY="-274" frameWidth="2048" frameHeight="2048"/>
+	<SubTexture name="cheer0000" x="0" y="1541" width="920" height="1542" frameX="-522" frameY="-275" frameWidth="2048" frameHeight="2048"/>
+	<SubTexture name="cheer0001" x="0" y="0" width="921" height="1541" frameX="-516" frameY="-275" frameWidth="2048" frameHeight="2048"/>
+	<SubTexture name="cheer0002" x="0" y="0" width="921" height="1541" frameX="-516" frameY="-275" frameWidth="2048" frameHeight="2048"/>
+</TextureAtlas>

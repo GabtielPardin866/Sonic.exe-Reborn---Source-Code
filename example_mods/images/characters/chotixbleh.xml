@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="chotixbleh.png">
+<SubTexture name="chotix down0000" x="0" y="1225" width="199" height="269" frameX="0" frameY="0" frameWidth="200" frameHeight="280" />
+<SubTexture name="chotix down0001" x="1369" y="0" width="200" height="270" frameX="-2" frameY="0" frameWidth="204" frameHeight="280" />
+<SubTexture name="chotix down0002" x="1369" y="270" width="200" height="270" frameX="-1" frameY="0" frameWidth="202" frameHeight="280" />
+<SubTexture name="chotix down0003" x="1369" y="540" width="200" height="270" frameX="-2" frameY="0" frameWidth="205" frameHeight="280" />
+<SubTexture name="chotix down0004" x="1369" y="810" width="200" height="270" frameX="-5" frameY="0" frameWidth="208" frameHeight="280" />
+<SubTexture name="chotix idle0000" x="760" y="941" width="242" height="279" frameX="-7" frameY="0" frameWidth="250" frameHeight="280" />
+<SubTexture name="chotix idle0001" x="1002" y="941" width="245" height="279" frameX="-2" frameY="0" frameWidth="247" frameHeight="280" />
+<SubTexture name="chotix idle0002" x="278" y="941" width="241" height="280" frameX="-2" frameY="0" frameWidth="245" frameHeight="280" />
+<SubTexture name="chotix idle0003" x="519" y="941" width="241" height="280" frameX="-2" frameY="0" frameWidth="245" frameHeight="280" />
+<SubTexture name="chotix idle0004" x="564" y="362" width="240" height="282" frameX="0" frameY="-9" frameWidth="241" frameHeight="296" />
+<SubTexture name="chotix idle0005" x="1093" y="569" width="240" height="283" frameX="-6" frameY="-6" frameWidth="246" frameHeight="292" />
+<SubTexture name="chotix idle0006" x="835" y="653" width="241" height="282" frameX="-2" frameY="-7" frameWidth="243" frameHeight="292" />
+<SubTexture name="chotix left0000" x="281" y="362" width="283" height="290" frameX="-5" frameY="-11" frameWidth="288" frameHeight="301" />
+<SubTexture name="chotix left0001" x="0" y="362" width="281" height="291" frameX="0" frameY="0" frameWidth="284" frameHeight="294" />
+<SubTexture name="chotix left0002" x="811" y="0" width="282" height="290" frameX="-5" frameY="-1" frameWidth="289" frameHeight="291" />
+<SubTexture name="chotix left0003" x="811" y="290" width="280" height="288" frameX="-1" frameY="-2" frameWidth="282" frameHeight="293" />
+<SubTexture name="chotix left0004" x="0" y="653" width="280" height="288" frameX="0" frameY="-2" frameWidth="283" frameHeight="292" />
+<SubTexture name="chotix left0005" x="280" y="653" width="280" height="288" frameX="-4" frameY="-2" frameWidth="287" frameHeight="292" />
+<SubTexture name="chotix right0000" x="0" y="941" width="278" height="284" frameX="-1" frameY="-3" frameWidth="280" frameHeight="290" />
+<SubTexture name="chotix right0001" x="1093" y="285" width="276" height="284" frameX="-1" frameY="-4" frameWidth="277" frameHeight="291" />
+<SubTexture name="chotix right0002" x="1093" y="0" width="276" height="285" frameX="-3" frameY="-3" frameWidth="283" frameHeight="292" />
+<SubTexture name="chotix right0003" x="560" y="653" width="275" height="287" frameX="-2" frameY="0" frameWidth="281" frameHeight="292" />
+<SubTexture name="chotix up0000" x="0" y="0" width="202" height="362" frameX="0" frameY="-4" frameWidth="228" frameHeight="367" />
+<SubTexture name="chotix up0001" x="202" y="0" width="203" height="362" frameX="0" frameY="-7" frameWidth="212" frameHeight="380" />
+<SubTexture name="chotix up0002" x="405" y="0" width="203" height="359" frameX="-1" frameY="-7" frameWidth="207" frameHeight="380" />
+<SubTexture name="chotix up0003" x="608" y="0" width="203" height="359" frameX="0" frameY="-7" frameWidth="217" frameHeight="380" />
+</TextureAtlas>

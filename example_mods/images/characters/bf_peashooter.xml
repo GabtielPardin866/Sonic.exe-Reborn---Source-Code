@@ -1,0 +1,252 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bf_peashooter.png">
+	<!-- Created with Adobe Animate version 23.0.2.103 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="down0000" x="0" y="0" width="259" height="291"/>
+	<SubTexture name="down0001" x="0" y="0" width="259" height="291"/>
+	<SubTexture name="down0002" x="0" y="0" width="259" height="291"/>
+	<SubTexture name="down0003" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down0004" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down0005" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down0006" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down0007" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down0008" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down0009" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down0010" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down0011" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down0012" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down0013" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down0014" x="259" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0000" x="0" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0001" x="0" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0002" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0003" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0004" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0005" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0006" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0007" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0008" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0009" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0010" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0011" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0012" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0013" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="down miss0014" x="518" y="0" width="259" height="291"/>
+	<SubTexture name="gameover0000" x="777" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0001" x="1098" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0002" x="1419" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0003" x="1740" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0004" x="2061" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0005" x="2382" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0006" x="2382" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0007" x="2703" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0008" x="2703" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0009" x="3024" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0010" x="3345" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0011" x="3666" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0012" x="3666" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0013" x="3987" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0014" x="3987" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0015" x="4308" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0016" x="4308" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0017" x="4308" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0018" x="4629" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0019" x="4629" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0020" x="4629" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0021" x="4950" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0022" x="4950" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0023" x="4950" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0024" x="4950" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0025" x="5271" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0026" x="5271" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0027" x="5592" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0028" x="5592" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0029" x="5913" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0030" x="5913" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0031" x="6234" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0032" x="6234" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0033" x="6555" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0034" x="6555" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0035" x="6555" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0036" x="6555" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0037" x="6555" y="0" width="321" height="355"/>
+	<SubTexture name="gameover0038" x="6555" y="0" width="321" height="355"/>
+	<SubTexture name="idle0000" x="6876" y="0" width="287" height="303"/>
+	<SubTexture name="idle0001" x="6876" y="0" width="287" height="303"/>
+	<SubTexture name="idle0002" x="7163" y="0" width="287" height="303"/>
+	<SubTexture name="idle0003" x="7163" y="0" width="287" height="303"/>
+	<SubTexture name="idle0004" x="7450" y="0" width="287" height="303"/>
+	<SubTexture name="idle0005" x="7450" y="0" width="287" height="303"/>
+	<SubTexture name="idle0006" x="7737" y="0" width="287" height="303"/>
+	<SubTexture name="idle0007" x="7737" y="0" width="287" height="303"/>
+	<SubTexture name="idle0008" x="7737" y="0" width="287" height="303"/>
+	<SubTexture name="idle0009" x="0" y="355" width="287" height="303"/>
+	<SubTexture name="idle0010" x="0" y="355" width="287" height="303"/>
+	<SubTexture name="idle0011" x="0" y="355" width="287" height="303"/>
+	<SubTexture name="idle0012" x="287" y="355" width="287" height="303"/>
+	<SubTexture name="idle0013" x="287" y="355" width="287" height="303"/>
+	<SubTexture name="idle0014" x="287" y="355" width="287" height="303"/>
+	<SubTexture name="idle0015" x="287" y="355" width="287" height="303"/>
+	<SubTexture name="idle0016" x="287" y="355" width="287" height="303"/>
+	<SubTexture name="idle0017" x="574" y="355" width="287" height="303"/>
+	<SubTexture name="idle0018" x="574" y="355" width="287" height="303"/>
+	<SubTexture name="idle0019" x="861" y="355" width="287" height="303"/>
+	<SubTexture name="left0000" x="1148" y="355" width="300" height="266"/>
+	<SubTexture name="left0001" x="1148" y="355" width="300" height="266"/>
+	<SubTexture name="left0002" x="1148" y="355" width="300" height="266"/>
+	<SubTexture name="left0003" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left0004" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left0005" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left0006" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left0007" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left0008" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left0009" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left0010" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left0011" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left0012" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left0013" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left0014" x="1448" y="355" width="300" height="266"/>
+	<SubTexture name="left miss0000" x="1748" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0001" x="1748" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0002" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0003" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0004" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0005" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0006" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0007" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0008" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0009" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0010" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0011" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0012" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0013" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="left miss0014" x="2043" y="355" width="295" height="265"/>
+	<SubTexture name="right0000" x="2338" y="355" width="312" height="283"/>
+	<SubTexture name="right0001" x="2338" y="355" width="312" height="283"/>
+	<SubTexture name="right0002" x="2338" y="355" width="312" height="283"/>
+	<SubTexture name="right0003" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right0004" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right0005" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right0006" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right0007" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right0008" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right0009" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right0010" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right0011" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right0012" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right0013" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right0014" x="2650" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0000" x="2338" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0001" x="2338" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0002" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0003" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0004" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0005" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0006" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0007" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0008" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0009" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0010" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0011" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0012" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0013" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="right miss0014" x="2962" y="355" width="312" height="283"/>
+	<SubTexture name="up0000" x="3274" y="355" width="281" height="331"/>
+	<SubTexture name="up0001" x="3274" y="355" width="281" height="331"/>
+	<SubTexture name="up0002" x="3274" y="355" width="281" height="331"/>
+	<SubTexture name="up0003" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up0004" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up0005" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up0006" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up0007" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up0008" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up0009" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up0010" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up0011" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up0012" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up0013" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up0014" x="3555" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0000" x="3274" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0001" x="3274" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0002" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0003" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0004" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0005" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0006" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0007" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0008" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0009" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0010" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0011" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0012" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0013" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="up miss0014" x="3836" y="355" width="281" height="331"/>
+	<SubTexture name="waitin0000" x="4117" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0001" x="4117" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0002" x="4117" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0003" x="4423" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0004" x="4423" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0005" x="4729" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0006" x="4729" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0007" x="4729" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0008" x="5035" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0009" x="5341" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0010" x="5341" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0011" x="5647" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0012" x="5647" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0013" x="5647" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0014" x="5953" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0015" x="5953" y="355" width="306" height="270"/>
+	<SubTexture name="waitin0016" x="6259" y="355" width="306" height="270"/>
+	<SubTexture name="you lose0000" x="6565" y="355" width="669" height="641"/>
+	<SubTexture name="you lose0001" x="6565" y="355" width="669" height="641"/>
+	<SubTexture name="you lose0002" x="7234" y="355" width="669" height="641"/>
+	<SubTexture name="you lose0003" x="7234" y="355" width="669" height="641"/>
+	<SubTexture name="you lose0004" x="0" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0005" x="0" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0006" x="669" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0007" x="669" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0008" x="1338" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0009" x="1338" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0010" x="2007" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0011" x="2007" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0012" x="2676" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0013" x="2676" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0014" x="3345" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0015" x="3345" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0016" x="4014" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0017" x="4014" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0018" x="4683" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0019" x="4683" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0020" x="5352" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0021" x="5352" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0022" x="6021" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0023" x="6021" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0024" x="6690" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0025" x="7359" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0026" x="7359" y="996" width="669" height="641"/>
+	<SubTexture name="you lose0027" x="0" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0028" x="0" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0029" x="669" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0030" x="669" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0031" x="1338" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0032" x="1338" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0033" x="2007" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0034" x="2007" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0035" x="2676" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0036" x="3345" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0037" x="4014" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0038" x="4683" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0039" x="5352" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0040" x="6021" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0041" x="6690" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0042" x="7359" y="1637" width="669" height="641"/>
+	<SubTexture name="you lose0043" x="0" y="2278" width="669" height="641"/>
+	<SubTexture name="you lose0044" x="669" y="2278" width="669" height="641"/>
+	<SubTexture name="you lose0045" x="669" y="2278" width="669" height="641"/>
+	<SubTexture name="you lose0046" x="1338" y="2278" width="669" height="641"/>
+	<SubTexture name="you lose0047" x="1338" y="2278" width="669" height="641"/>
+	<SubTexture name="you lose0048" x="2007" y="2278" width="669" height="641"/>
+	<SubTexture name="you lose0049" x="2007" y="2278" width="669" height="641"/>
+	<SubTexture name="you lose0050" x="2676" y="2278" width="669" height="641"/>
+</TextureAtlas>

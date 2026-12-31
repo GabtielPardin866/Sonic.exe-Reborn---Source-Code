@@ -1,0 +1,3 @@
+Bars for cinematics :)
+Value1: 1 = Show, 2 = Hide
+Value2: Duration

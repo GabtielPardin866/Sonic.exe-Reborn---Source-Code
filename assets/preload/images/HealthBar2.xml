@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="HealthBar2.png">
+<SubTexture name="HealthBar2 67anim0000" x="0" y="0" width="690" height="55" frameX="-1" frameY="0" frameWidth="692" frameHeight="55" />
+<SubTexture name="HealthBar2 67anim0001" x="0" y="109" width="690" height="52" frameX="-1" frameY="-3" frameWidth="692" frameHeight="55" />
+<SubTexture name="HealthBar2 67anim0002" x="0" y="55" width="689" height="54" frameX="-2" frameY="-1" frameWidth="692" frameHeight="55" />
+</TextureAtlas>

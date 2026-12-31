@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				-31
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "YcrMadIDLE",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				210,
+				-30
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "YcrMadLEFT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				110,
+				-120
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "YcrMadDOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				520,
+				70
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "YcrMadUP",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-100,
+				-90
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "YcrMadRIGHT",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SonicYCRmaddywaddy",
+	"position": [
+		120,
+		300
+	],
+	"healthicon": "ycr-pissy",
+	"flip_x": false,
+	"healthbar_colors": [
+		22,
+		13,
+		135
+	],
+	"camera_position": [
+		60,
+		150
+	],
+	"sing_duration": 6.1,
+	"scale": 0.9
+}

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="GradGlitch.png">
+	<SubTexture name="grad0000" x="5" y="5" width="1280" height="720"/>
+	<SubTexture name="grad0001" x="5" y="5" width="1280" height="720"/>
+	<SubTexture name="grad0002" x="5" y="5" width="1280" height="720"/>
+	<SubTexture name="grad0003" x="5" y="735" width="1280" height="720"/>
+	<SubTexture name="grad0004" x="5" y="735" width="1280" height="720"/>
+	<SubTexture name="grad0005" x="5" y="735" width="1280" height="720"/>
+	<SubTexture name="grad0006" x="1295" y="5" width="1280" height="720"/>
+	<SubTexture name="grad0007" x="1295" y="5" width="1280" height="720"/>
+	<SubTexture name="grad0008" x="1295" y="5" width="1280" height="720"/>
+</TextureAtlas>

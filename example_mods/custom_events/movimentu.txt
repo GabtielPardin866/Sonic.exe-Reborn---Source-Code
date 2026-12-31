@@ -1,0 +1,6 @@
+coloca no valor 1 'parar' se quiser parar a seta
+coloca no valor 1 'ini' se quiser iniciar de formar razoavel a seta
+coloca no valor 1 'pouco' se quiser mexer pouco a seta
+coloca no valor 1 'medio' se quiser mexer media a seta
+coloca no valor 1 'muito' se quiser mexer muito a seta
+Please don't change value 2

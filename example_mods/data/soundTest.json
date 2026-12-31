@@ -1,0 +1,42 @@
+{
+	"_help": [
+		"Sound test codes. PCM and DA go from 0 to 99. A code only works (and only shows in the hidden file) when its file exists.",
+		"type 'song':  value = song name, optional 'difficulty' (default Hard)",
+		"type 'image': value = image path inside images/ (no .png), optional 'music' = file in music/",
+		"type 'video': value = video name inside videos/ (no .mp4)",
+		"group = only to keep this file organized. The hidden file made after Too Slow in Story Mode lists just the codes, in this order",
+		"Typing the code of a song also makes it show up in freeplay",
+		"hidden: true = never listed in the hidden file (the code is found somewhere else)",
+		"locked: true = video only: it can't be skipped and the game can't be closed until it ends, and it keeps playing in the background",
+		"Meme images go in images/soundtest/memes/ (Thanks.png is a copy of hell.png for now)"
+	],
+	"codes": [
+		{ "pcm": 7, "da": 7, "type": "song", "value": "Cycles", "group": "songs" },
+		{ "pcm": 25, "da": 12, "type": "song", "value": "Endless", "group": "songs" },
+		{ "pcm": 12, "da": 25, "type": "song", "value": "Endeavours", "group": "songs" },
+		{ "pcm": 66, "da": 6, "type": "song", "value": "Sunshine", "group": "songs" },
+		{ "pcm": 60, "da": 66, "type": "song", "value": "Soulless", "group": "songs" },
+		{ "pcm": 20, "da": 9, "type": "song", "value": "Funkcraft", "group": "songs" },
+		{ "pcm": 3, "da": 1, "type": "song", "value": "0n3-l1f3", "group": "songs" },
+		{ "pcm": 21, "da": 2, "type": "song", "value": "Blind Love", "group": "songs" },
+		{ "pcm": 20, "da": 16, "type": "song", "value": "Grimber", "group": "songs" },
+		{ "pcm": 19, "da": 93, "type": "song", "value": "Sleepless", "group": "songs" },
+		{ "pcm": 80, "da": 8, "type": "song", "value": "Speed Impotent", "group": "songs" },
+		{ "pcm": 32, "da": 31, "type": "song", "value": "Stardust Speeding", "group": "songs" },
+		{ "pcm": 90, "da": 43, "type": "song", "value": "Trypophobia", "group": "songs" },
+		{ "pcm": 24, "da": 26, "type": "song", "value": "Midnight Fright", "difficulty": "Canon", "group": "songs" },
+		{ "pcm": 24, "da": 12, "type": "song", "value": "Bloody Xmas", "group": "songs" },
+		{ "pcm": 13, "da": 37, "type": "song", "value": "Milk", "hidden": true },
+		{ "pcm": 9, "da": 63, "type": "song", "value": "Ultra-Instinct", "hidden": true },
+
+		{ "pcm": 10, "da": 19, "type": "image", "value": "soundtest/memes/hell", "music": "SpiderargSpamtonBullshitinmyassRewritteninabigbang", "group": "Memes and Videos" },
+		{ "pcm": 20, "da": 17, "type": "image", "value": "soundtest/memes/2017x", "music": "2017typebeat", "group": "Memes and Videos" },
+		{ "pcm": 64, "da": 9, "type": "image", "value": "soundtest/memes/Sunky", "music": "sunky beat", "group": "Memes and Videos" },
+		{ "pcm": 0, "da": 1, "type": "image", "value": "soundtest/memes/image", "music": "didntthecreator", "group": "Memes and Videos" },
+		{ "pcm": 88, "da": 29, "type": "video", "value": "Luis protocol dance", "group": "Memes and Videos" },
+		{ "pcm": 21, "da": 37, "type": "video", "value": "Timeline 1", "group": "Memes and Videos" },
+		{ "pcm": 4, "da": 3, "type": "image", "value": "soundtest/memes/Thanks", "group": "Memes and Videos" },
+
+		{ "pcm": 19, "da": 87, "type": "video", "value": "Hippo", "locked": true, "hidden": true }
+	]
+}

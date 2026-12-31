@@ -1,0 +1,9 @@
+{
+	"directory": "egg hill",
+	"defaultZoom": 0.9,
+	"isPixelStage": true,
+
+       "boyfriend": [1100, 220],
+       "girlfriend": [100, -160],
+       "opponent": [130, 3]
+}

@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Lord X Idle"
+		},
+		{
+			"offsets": [
+				139,
+				125
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Lord X Up"
+		},
+		{
+			"offsets": [
+				117,
+				-156
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Lord X Down"
+		},
+		{
+			"offsets": [
+				146,
+				5
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Lord X Left"
+		},
+		{
+			"offsets": [
+				42,
+				31
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Lord X Right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Lord_X_Christmas_Assets",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "lordHOHO",
+	"flip_x": false,
+	"healthbar_colors": [
+		120,
+		20,
+		40
+	],
+	"camera_position": [
+		150,
+		130
+	],
+	"sing_duration": 4,
+	"scale": 0.75
+}

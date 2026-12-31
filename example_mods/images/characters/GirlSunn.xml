@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="GirlSunn.png">
+	<!-- Created with Adobe Animate version 23.0.2.103 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Hey0000" x="0" y="0" width="1409" height="1274" frameX="0" frameY="-6" frameWidth="1409" frameHeight="1301"/>
+	<SubTexture name="Hey0001" x="0" y="0" width="1409" height="1274" frameX="0" frameY="-6" frameWidth="1409" frameHeight="1301"/>
+	<SubTexture name="Hey0002" x="1409" y="0" width="1355" height="1301" frameX="-3" frameY="0" frameWidth="1409" frameHeight="1301"/>
+	<SubTexture name="Hey0003" x="2764" y="0" width="1309" height="1186" frameX="-29" frameY="-52" frameWidth="1409" frameHeight="1301"/>
+	<SubTexture name="Hey0004" x="2764" y="0" width="1309" height="1186" frameX="-29" frameY="-52" frameWidth="1409" frameHeight="1301"/>
+	<SubTexture name="Hey0005" x="2764" y="0" width="1309" height="1186" frameX="-29" frameY="-52" frameWidth="1409" frameHeight="1301"/>
+	<SubTexture name="Hey0006" x="2764" y="0" width="1309" height="1186" frameX="-29" frameY="-52" frameWidth="1409" frameHeight="1301"/>
+	<SubTexture name="SUS0000" x="4073" y="0" width="1411" height="1349"/>
+	<SubTexture name="SUS0001" x="4073" y="0" width="1411" height="1349"/>
+	<SubTexture name="SUS0002" x="5484" y="0" width="1343" height="1187" frameX="-61" frameY="-95" frameWidth="1411" frameHeight="1349"/>
+	<SubTexture name="SUS0003" x="6827" y="0" width="1309" height="1176" frameX="-70" frameY="-86" frameWidth="1411" frameHeight="1349"/>
+	<SubTexture name="SUS0004" x="6827" y="0" width="1309" height="1176" frameX="-70" frameY="-86" frameWidth="1411" frameHeight="1349"/>
+	<SubTexture name="SUS0005" x="6827" y="0" width="1309" height="1176" frameX="-70" frameY="-86" frameWidth="1411" frameHeight="1349"/>
+	<SubTexture name="SUS0006" x="6827" y="0" width="1309" height="1176" frameX="-70" frameY="-86" frameWidth="1411" frameHeight="1349"/>
+	<SubTexture name="Sad0000" x="0" y="1349" width="1309" height="1162" frameX="0" frameY="-45" frameWidth="1309" frameHeight="1207"/>
+	<SubTexture name="Sad0001" x="0" y="1349" width="1309" height="1162" frameX="0" frameY="-45" frameWidth="1309" frameHeight="1207"/>
+	<SubTexture name="Sad0002" x="1309" y="1349" width="1281" height="1205" frameX="-14" frameY="0" frameWidth="1309" frameHeight="1207"/>
+	<SubTexture name="Sad0003" x="2590" y="1349" width="1309" height="1176" frameX="0" frameY="-26" frameWidth="1309" frameHeight="1207"/>
+	<SubTexture name="Sad0004" x="2590" y="1349" width="1309" height="1176" frameX="0" frameY="-26" frameWidth="1309" frameHeight="1207"/>
+	<SubTexture name="Sad0005" x="2590" y="1349" width="1309" height="1176" frameX="0" frameY="-26" frameWidth="1309" frameHeight="1207"/>
+	<SubTexture name="Sad0006" x="2590" y="1349" width="1309" height="1176" frameX="0" frameY="-26" frameWidth="1309" frameHeight="1207"/>
+	<SubTexture name="sunGFA0000" x="3899" y="1349" width="1452" height="1345" frameX="-11" frameY="-6" frameWidth="1464" frameHeight="1362"/>
+	<SubTexture name="sunGFA0001" x="5351" y="1349" width="1464" height="1362"/>
+	<SubTexture name="sunGFA0002" x="5351" y="1349" width="1464" height="1362"/>
+	<SubTexture name="sunGFA0003" x="0" y="2711" width="1437" height="1334" frameX="-26" frameY="-11" frameWidth="1464" frameHeight="1362"/>
+	<SubTexture name="sunGFA0004" x="0" y="2711" width="1437" height="1334" frameX="-26" frameY="-11" frameWidth="1464" frameHeight="1362"/>
+	<SubTexture name="sunGFA0005" x="1437" y="2711" width="1325" height="1194" frameX="-129" frameY="-63" frameWidth="1464" frameHeight="1362"/>
+	<SubTexture name="sunGFA0006" x="1437" y="2711" width="1325" height="1194" frameX="-129" frameY="-63" frameWidth="1464" frameHeight="1362"/>
+	<SubTexture name="sunGFA0007" x="1326" y="4085" width="1309" height="1176" frameX="-143" frameY="-69" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFA0008" x="1326" y="4085" width="1309" height="1176" frameX="-143" frameY="-69" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFA0009" x="1326" y="4085" width="1309" height="1176" frameX="-143" frameY="-69" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFA0010" x="1326" y="4085" width="1309" height="1176" frameX="-143" frameY="-69" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFA0011" x="1326" y="4085" width="1309" height="1176" frameX="-143" frameY="-69" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFB0000" x="2762" y="2711" width="1476" height="1359" frameX="-1" frameY="-6" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFB0001" x="4238" y="2711" width="1489" height="1374"/>
+	<SubTexture name="sunGFB0002" x="4238" y="2711" width="1489" height="1374"/>
+	<SubTexture name="sunGFB0003" x="5727" y="2711" width="1456" height="1346" frameX="-1" frameY="-12" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFB0004" x="5727" y="2711" width="1456" height="1346" frameX="-1" frameY="-12" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFB0005" x="0" y="4085" width="1326" height="1196" frameX="-13" frameY="-74" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFB0006" x="0" y="4085" width="1326" height="1196" frameX="-13" frameY="-74" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFB0007" x="1326" y="4085" width="1309" height="1176" frameX="-14" frameY="-81" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFB0008" x="1326" y="4085" width="1309" height="1176" frameX="-14" frameY="-81" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFB0009" x="1326" y="4085" width="1309" height="1176" frameX="-14" frameY="-81" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFB0010" x="1326" y="4085" width="1309" height="1176" frameX="-14" frameY="-81" frameWidth="1489" frameHeight="1374"/>
+	<SubTexture name="sunGFB0011" x="1326" y="4085" width="1309" height="1176" frameX="-14" frameY="-81" frameWidth="1489" frameHeight="1374"/>
+</TextureAtlas>

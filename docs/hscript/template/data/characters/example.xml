@@ -1,0 +1,9 @@
+<!-- data/characters/<name>.xml is used when characters/<name>.json doesn't exist.
+     The sprite is images/characters/<sprite>.png + .xml -->
+<character sprite="example" icon="example" color="#AF66CE" holdTime="6.1" x="0" y="0" camx="0" camy="0" scale="1">
+	<anim name="idle" anim="Idle" fps="24" loop="false" x="0" y="0" />
+	<anim name="singLEFT" anim="Left" fps="24" loop="false" x="0" y="0" />
+	<anim name="singDOWN" anim="Down" fps="24" loop="false" x="0" y="0" />
+	<anim name="singUP" anim="Up" fps="24" loop="false" x="0" y="0" />
+	<anim name="singRIGHT" anim="Right" fps="24" loop="false" x="0" y="0" />
+</character>

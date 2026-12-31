@@ -1,0 +1,2 @@
+Used in specific chart scripts,
+does not have global functionality.

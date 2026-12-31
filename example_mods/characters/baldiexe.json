@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				580,
+				404
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				580,
+				404
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				589,
+				397
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				595,
+				398
+			],
+			"anim": "singRIGHT",
+			"fps": 30,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				591,
+				410
+			],
+			"anim": "singDOWN",
+			"fps": 31,
+			"name": "down",
+			"indices": []
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/baldiexe",
+	"position": [
+		590,
+		510
+	],
+	"healthicon": "bal",
+	"flip_x": false,
+	"healthbar_colors": [
+		137,
+		120,
+		81
+	],
+	"camera_position": [
+		-660,
+		-480
+	],
+	"sing_duration": 4,
+	"scale": 1.4
+}

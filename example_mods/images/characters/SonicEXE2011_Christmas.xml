@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="SonicEXE2011_Christmas.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Sonic2011 Down0000" x="9" y="9" width="880" height="626" frameX="0" frameY="-24" frameWidth="882" frameHeight="651"/>
+	<SubTexture name="Sonic2011 Down0001" x="9" y="9" width="880" height="626" frameX="0" frameY="-24" frameWidth="882" frameHeight="651"/>
+	<SubTexture name="Sonic2011 Down0002" x="899" y="9" width="871" height="631" frameX="-9" frameY="-20" frameWidth="882" frameHeight="651"/>
+	<SubTexture name="Sonic2011 Down0003" x="899" y="9" width="871" height="631" frameX="-9" frameY="-20" frameWidth="882" frameHeight="651"/>
+	<SubTexture name="Sonic2011 Down0004" x="1780" y="9" width="872" height="632" frameX="-10" frameY="-19" frameWidth="882" frameHeight="651"/>
+	<SubTexture name="Sonic2011 Down0005" x="1780" y="9" width="872" height="632" frameX="-10" frameY="-19" frameWidth="882" frameHeight="651"/>
+	<SubTexture name="Sonic2011 Down0006" x="2662" y="9" width="872" height="631" frameX="-10" frameY="-20" frameWidth="882" frameHeight="651"/>
+	<SubTexture name="Sonic2011 Down0007" x="2662" y="9" width="872" height="631" frameX="-10" frameY="-20" frameWidth="882" frameHeight="651"/>
+	<SubTexture name="Sonic2011 Down0008" x="2662" y="9" width="872" height="631" frameX="-10" frameY="-20" frameWidth="882" frameHeight="651"/>
+	<SubTexture name="Sonic2011 Down0009" x="3544" y="9" width="848" height="651" frameX="-11" frameY="0" frameWidth="882" frameHeight="651"/>
+	<SubTexture name="Sonic2011 Down0010" x="3544" y="9" width="848" height="651" frameX="-11" frameY="0" frameWidth="882" frameHeight="651"/>
+	<SubTexture name="Sonic2011 Idle0000" x="9" y="670" width="665" height="774" frameX="-4" frameY="-6" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0001" x="9" y="670" width="665" height="774" frameX="-4" frameY="-6" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0002" x="684" y="670" width="667" height="779" frameX="-3" frameY="-1" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0003" x="684" y="670" width="667" height="779" frameX="-3" frameY="-1" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0004" x="1361" y="670" width="662" height="781" frameX="-3" frameY="0" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0005" x="1361" y="670" width="662" height="781" frameX="-3" frameY="0" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0006" x="2033" y="670" width="658" height="778" frameX="-4" frameY="-3" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0007" x="2033" y="670" width="658" height="778" frameX="-4" frameY="-3" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0008" x="2701" y="670" width="657" height="777" frameX="-4" frameY="-4" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0009" x="2701" y="670" width="657" height="777" frameX="-4" frameY="-4" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0010" x="3368" y="670" width="660" height="778" frameX="-2" frameY="-3" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0011" x="3368" y="670" width="660" height="778" frameX="-2" frameY="-3" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0012" x="4038" y="670" width="664" height="775" frameX="0" frameY="-5" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Idle0013" x="4038" y="670" width="664" height="775" frameX="0" frameY="-5" frameWidth="670" frameHeight="781"/>
+	<SubTexture name="Sonic2011 Left0000" x="9" y="1461" width="682" height="742" frameX="0" frameY="-11" frameWidth="707" frameHeight="753"/>
+	<SubTexture name="Sonic2011 Left0001" x="9" y="1461" width="682" height="742" frameX="0" frameY="-11" frameWidth="707" frameHeight="753"/>
+	<SubTexture name="Sonic2011 Left0002" x="701" y="1461" width="702" height="741" frameX="-5" frameY="-12" frameWidth="707" frameHeight="753"/>
+	<SubTexture name="Sonic2011 Left0003" x="701" y="1461" width="702" height="741" frameX="-5" frameY="-12" frameWidth="707" frameHeight="753"/>
+	<SubTexture name="Sonic2011 Left0004" x="1413" y="1461" width="683" height="732" frameX="-19" frameY="-21" frameWidth="707" frameHeight="753"/>
+	<SubTexture name="Sonic2011 Left0005" x="1413" y="1461" width="683" height="732" frameX="-19" frameY="-21" frameWidth="707" frameHeight="753"/>
+	<SubTexture name="Sonic2011 Left0006" x="2106" y="1461" width="681" height="730" frameX="-21" frameY="-23" frameWidth="707" frameHeight="753"/>
+	<SubTexture name="Sonic2011 Left0007" x="2106" y="1461" width="681" height="730" frameX="-21" frameY="-23" frameWidth="707" frameHeight="753"/>
+	<SubTexture name="Sonic2011 Left0008" x="2106" y="1461" width="681" height="730" frameX="-21" frameY="-23" frameWidth="707" frameHeight="753"/>
+	<SubTexture name="Sonic2011 Left0009" x="2797" y="1461" width="673" height="753" frameX="-20" frameY="0" frameWidth="707" frameHeight="753"/>
+	<SubTexture name="Sonic2011 Left0010" x="2797" y="1461" width="673" height="753" frameX="-20" frameY="0" frameWidth="707" frameHeight="753"/>
+	<SubTexture name="Sonic2011 Right0000" x="3480" y="1461" width="777" height="704" frameX="-9" frameY="-4" frameWidth="796" frameHeight="708"/>
+	<SubTexture name="Sonic2011 Right0001" x="9" y="2224" width="787" height="704" frameX="-9" frameY="-4" frameWidth="796" frameHeight="708"/>
+	<SubTexture name="Sonic2011 Right0002" x="806" y="2224" width="722" height="701" frameX="-4" frameY="-7" frameWidth="796" frameHeight="708"/>
+	<SubTexture name="Sonic2011 Right0003" x="806" y="2224" width="722" height="701" frameX="-4" frameY="-7" frameWidth="796" frameHeight="708"/>
+	<SubTexture name="Sonic2011 Right0004" x="1538" y="2224" width="693" height="696" frameX="-9" frameY="-12" frameWidth="796" frameHeight="708"/>
+	<SubTexture name="Sonic2011 Right0005" x="1538" y="2224" width="693" height="696" frameX="-9" frameY="-12" frameWidth="796" frameHeight="708"/>
+	<SubTexture name="Sonic2011 Right0006" x="2241" y="2224" width="696" height="695" frameX="-9" frameY="-13" frameWidth="796" frameHeight="708"/>
+	<SubTexture name="Sonic2011 Right0007" x="2241" y="2224" width="696" height="695" frameX="-9" frameY="-13" frameWidth="796" frameHeight="708"/>
+	<SubTexture name="Sonic2011 Right0008" x="2241" y="2224" width="696" height="695" frameX="-9" frameY="-13" frameWidth="796" frameHeight="708"/>
+	<SubTexture name="Sonic2011 Right0009" x="2947" y="2224" width="694" height="708" frameX="0" frameY="0" frameWidth="796" frameHeight="708"/>
+	<SubTexture name="Sonic2011 Right0010" x="2947" y="2224" width="694" height="708" frameX="0" frameY="0" frameWidth="796" frameHeight="708"/>
+	<SubTexture name="Sonic2011 Up0000" x="3651" y="2224" width="613" height="839" frameX="-11" frameY="0" frameWidth="628" frameHeight="839"/>
+	<SubTexture name="Sonic2011 Up0001" x="3651" y="2224" width="613" height="839" frameX="-11" frameY="0" frameWidth="628" frameHeight="839"/>
+	<SubTexture name="Sonic2011 Up0002" x="9" y="3073" width="617" height="828" frameX="-4" frameY="-10" frameWidth="628" frameHeight="839"/>
+	<SubTexture name="Sonic2011 Up0003" x="9" y="3073" width="617" height="828" frameX="-4" frameY="-10" frameWidth="628" frameHeight="839"/>
+	<SubTexture name="Sonic2011 Up0004" x="636" y="3073" width="614" height="824" frameX="-11" frameY="-14" frameWidth="628" frameHeight="839"/>
+	<SubTexture name="Sonic2011 Up0005" x="636" y="3073" width="614" height="824" frameX="-11" frameY="-14" frameWidth="628" frameHeight="839"/>
+	<SubTexture name="Sonic2011 Up0006" x="1260" y="3073" width="612" height="822" frameX="-13" frameY="-16" frameWidth="628" frameHeight="839"/>
+	<SubTexture name="Sonic2011 Up0007" x="1260" y="3073" width="612" height="822" frameX="-13" frameY="-16" frameWidth="628" frameHeight="839"/>
+	<SubTexture name="Sonic2011 Up0008" x="1260" y="3073" width="612" height="822" frameX="-13" frameY="-16" frameWidth="628" frameHeight="839"/>
+	<SubTexture name="Sonic2011 Up0009" x="1882" y="3073" width="628" height="819" frameX="0" frameY="-19" frameWidth="628" frameHeight="839"/>
+	<SubTexture name="Sonic2011 Up0010" x="1882" y="3073" width="628" height="819" frameX="0" frameY="-19" frameWidth="628" frameHeight="839"/>
+</TextureAtlas>

@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				168,
+				-80
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				161,
+				-108
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				215,
+				22
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				201,
+				-81
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				212,
+				-92
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/tales",
+	"position": [
+		100,
+		0
+	],
+	"healthicon": "CRAZY_TAILS",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		163,
+		96
+	],
+	"camera_position": [
+		-40,
+		120
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

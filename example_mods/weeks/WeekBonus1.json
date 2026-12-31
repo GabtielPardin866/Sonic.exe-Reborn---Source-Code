@@ -1,0 +1,86 @@
+{
+	"storyName": "One more Time",
+	"difficulties": "Hard",
+	"hideFreeplay": false,
+	"weekBackground": "Satan",
+	"weekBefore": "week3",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": true,
+	"songs": [
+		[
+			"Cycles",
+			"soylent",
+			[
+				146,
+				193,
+				253
+			]
+		],
+		[
+			"endless",
+			"masinGG",
+			[
+				0,
+				20,
+				133
+			]
+		],
+		[
+			"endeavours",
+			"masinGG",
+			[
+				0,
+				20,
+				133
+			]
+		],
+		[
+			"maniac",
+			"crazy_tails",
+			[
+				255,
+				173,
+				133
+			]
+		],
+		[
+			"blind-love",
+			"girl",
+			[
+				255,
+				73,
+				133
+			]
+		],
+		[
+			"0n3-l1f3",
+			"son1c_pixel",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"speed-impotent",
+			"epico",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hiddenUntilUnlocked": true,
+	"weekName": "WAZZAAA"
+}

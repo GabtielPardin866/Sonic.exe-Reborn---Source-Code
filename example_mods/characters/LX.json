@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				97,
+				-27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Lord_X_Left"
+		},
+		{
+			"offsets": [
+				-28,
+				89
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Lord_X_Up"
+		},
+		{
+			"offsets": [
+				-142,
+				-28
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Lord_X_Right"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-29,
+				-234
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Lord_X_Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-168,
+				-103
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Lord_X_Idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Lord_X",
+	"position": [
+		-63,
+		20
+	],
+	"healthicon": "soylent",
+	"flip_x": false,
+	"healthbar_colors": [
+		120,
+		119,
+		176
+	],
+	"camera_position": [
+		180,
+		200
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

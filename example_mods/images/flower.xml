@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="flower.png"><SubTexture name="flowerloop0000" x="96" y="0" width="112" height="88" frameX="-24" frameY="-32" frameWidth="160" frameHeight="160" />
+<SubTexture name="flowerloop0001" x="0" y="0" width="96" height="128" frameX="-32" frameY="-16" frameWidth="160" frameHeight="160" />
+</TextureAtlas>

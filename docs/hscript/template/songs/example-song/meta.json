@@ -1,0 +1,9 @@
+{
+	"name": "example-song",
+	"displayName": "Example Song",
+	"bpm": 150,
+	"icon": "dad",
+	"color": "#AF66CE",
+	"difficulties": ["easy", "normal", "hard"],
+	"needsVoices": true
+}

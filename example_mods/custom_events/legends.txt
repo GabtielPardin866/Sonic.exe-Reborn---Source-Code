@@ -1,0 +1,9 @@
+Value 1: o texto
+Value 2: codigo da cor
+
+example: 
+
+like
+FF0000
+
+result: vemelho "like" texto

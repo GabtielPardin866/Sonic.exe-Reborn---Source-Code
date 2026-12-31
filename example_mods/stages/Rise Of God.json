@@ -1,0 +1,9 @@
+{
+	"directory": "",
+	"defaultZoom": 0.5,
+	"isPixelStage": false,
+
+	"boyfriend": [1330, 430],
+	"girlfriend": [700, 360],
+	"opponent": [-60, 370]
+}

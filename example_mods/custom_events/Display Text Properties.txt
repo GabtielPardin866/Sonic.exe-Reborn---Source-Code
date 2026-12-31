@@ -1,0 +1,5 @@
+Globally changes properties of the
+"Display Text" event for the duration of the song.
+
+Value 1: Property (x, y, color etc.)
+Value 2: New value

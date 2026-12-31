@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="SCREAM.png">
+<SubTexture name="EXE0000" x="0" y="0" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0001" x="0" y="0" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0002" x="0" y="0" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0003" x="0" y="0" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0004" x="0" y="0" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0005" x="0" y="0" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0006" x="0" y="0" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0007" x="0" y="0" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0008" x="0" y="0" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0009" x="825" y="0" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0010" x="0" y="544" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0011" x="825" y="544" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0012" x="0" y="1088" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0013" x="825" y="1088" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0014" x="1650" y="0" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+<SubTexture name="EXE0015" x="1650" y="544" width="825" height="544" frameX="0" frameY="0" frameWidth="825" frameHeight="544" />
+</TextureAtlas>

@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				13
+			],
+			"anim": "danceRight",
+			"fps": 20,
+			"name": "sunGFB",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				52,
+				8
+			],
+			"anim": "danceLeft",
+			"fps": 20,
+			"name": "sunGFA",
+			"indices": []
+		},
+		{
+			"offsets": [
+				23,
+				15
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "special-anim",
+			"loop": false,
+			"name": "SUS"
+		},
+		{
+			"offsets": [
+				-5,
+				-9
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "sad",
+			"loop": false,
+			"name": "Sad"
+		},
+		{
+			"offsets": [
+				8,
+				1
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "cheer",
+			"loop": false,
+			"name": "Hey"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/GirlSunn",
+	"position": [
+		-280,
+		-230
+	],
+	"healthicon": "gf",
+	"flip_x": false,
+	"healthbar_colors": [
+		165,
+		0,
+		77
+	],
+	"camera_position": [
+		160,
+		420
+	],
+	"sing_duration": 4,
+	"scale": 0.4
+}

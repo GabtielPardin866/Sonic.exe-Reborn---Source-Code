@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-100,
+				-140
+			],
+			"anim": "idle",
+			"fps": 22,
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-26,
+				-55
+			],
+			"anim": "singLEFT",
+			"fps": 22,
+			"name": "Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-55
+			],
+			"anim": "singUP",
+			"fps": 22,
+			"name": "Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-29,
+				-55
+			],
+			"anim": "singRIGHT",
+			"fps": 22,
+			"name": "Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-56
+			],
+			"anim": "Turn",
+			"fps": 22,
+			"name": "Turn",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-29,
+				-55
+			],
+			"anim": "singDOWN",
+			"fps": 22,
+			"name": "Down",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/starvingback",
+	"position": [
+		-110,
+		10
+	],
+	"healthicon": "starved",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
+	"camera_position": [
+		-50,
+		-110
+	],
+	"sing_duration": 5.1,
+	"scale": 1
+}

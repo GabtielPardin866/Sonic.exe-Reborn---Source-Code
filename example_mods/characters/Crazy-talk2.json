@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				161,
+				-108
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				215,
+				22
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				201,
+				-81
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				212,
+				-92
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"offsets": [
+				168,
+				-80
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "talk"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/talk1",
+	"position": [
+		100,
+		0
+	],
+	"healthicon": "CRAZY_TAILS",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		163,
+		96
+	],
+	"camera_position": [
+		-40,
+		120
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

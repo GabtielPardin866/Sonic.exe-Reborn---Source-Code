@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="anwater.png">
+	<!-- Created with Adobe Animate version 23.0.1.70 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="bop0000" x="24" y="24" width="1192" height="670" frameX="0" frameY="-8" frameWidth="1192" frameHeight="678"/>
+	<SubTexture name="bop0001" x="24" y="24" width="1192" height="670" frameX="0" frameY="-8" frameWidth="1192" frameHeight="678"/>
+	<SubTexture name="bop0002" x="1253" y="24" width="1192" height="675" frameX="0" frameY="-3" frameWidth="1192" frameHeight="678"/>
+	<SubTexture name="bop0003" x="1253" y="24" width="1192" height="675" frameX="0" frameY="-3" frameWidth="1192" frameHeight="678"/>
+	<SubTexture name="bop0004" x="2482" y="24" width="1192" height="678"/>
+	<SubTexture name="bop0005" x="2482" y="24" width="1192" height="678"/>
+</TextureAtlas>

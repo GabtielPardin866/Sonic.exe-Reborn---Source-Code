@@ -1,0 +1,68 @@
+{
+	"storyName": "One more Time",
+	"difficulties": "Hard",
+	"hideFreeplay": false,
+	"weekBackground": "Satan",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "week3",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"cold-fog",
+			"frozen-blud",
+			[
+				66,
+				255,
+				73
+			]
+		],
+		[
+			"judgement",
+			"dad",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"fight-or-flight",
+			"dad",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"placeholder",
+			"dad",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"TheShitThatKilledBiggie",
+			"ycreee",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "WAZZAAA",
+	"hiddenUntilUnlocked": true
+}

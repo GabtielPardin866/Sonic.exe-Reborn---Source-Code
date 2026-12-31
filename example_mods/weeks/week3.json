@@ -1,0 +1,50 @@
+{
+	"storyName": "One more Time",
+	"difficulties": "Hard",
+	"hideFreeplay": false,
+	"weekBackground": "Satan",
+	"weekBefore": "week1",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"eerie-feeling",
+			"tails_pixel",
+			[
+				106,
+				113,
+				253
+			]
+		],
+		[
+			"trypophobia",
+			"Omt_pixel",
+			[
+				0,
+				113,
+				253
+			]
+		],
+		[
+			"rise-of-god",
+			"omt_pixel",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "WAZZAAA"
+}

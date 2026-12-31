@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 22,
+			"name": "idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				435,
+				17
+			],
+			"anim": "singLEFT",
+			"fps": 22,
+			"name": "singLEFT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				351,
+				33
+			],
+			"anim": "singDOWN",
+			"fps": 22,
+			"name": "singDOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				180,
+				265
+			],
+			"anim": "singUP",
+			"fps": 22,
+			"name": "singUP",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				91,
+				147
+			],
+			"anim": "singRIGHT",
+			"fps": 22,
+			"name": "singRIGHT",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/starvedDamino",
+	"position": [
+		-110,
+		10
+	],
+	"healthicon": "starved",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
+	"camera_position": [
+		-150,
+		-110
+	],
+	"sing_duration": 5.1,
+	"scale": 1
+}

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="ENDsonic.png">
+<SubTexture name="Idle0000" x="37" y="0" width="39" height="49" frameX="-22" frameY="-16" frameWidth="74" frameHeight="71" />
+<SubTexture name="Up0000" x="0" y="0" width="37" height="50" frameX="-22" frameY="-15" frameWidth="74" frameHeight="71" />
+<SubTexture name="Up0001" x="76" y="0" width="38" height="49" frameX="-22" frameY="-16" frameWidth="74" frameHeight="71" />
+<SubTexture name="Left0000" x="40" y="50" width="41" height="48" frameX="-10" frameY="-18" frameWidth="61" frameHeight="56" />
+<SubTexture name="Left0001" x="0" y="50" width="40" height="49" frameX="-9" frameY="-17" frameWidth="61" frameHeight="56" />
+<SubTexture name="Right0000" x="0" y="99" width="43" height="46" frameX="-13" frameY="-20" frameWidth="61" frameHeight="56" />
+<SubTexture name="Right0001" x="43" y="99" width="43" height="46" frameX="-14" frameY="-20" frameWidth="61" frameHeight="56" />
+<SubTexture name="Down0000" x="86" y="99" width="40" height="46" frameX="-17" frameY="-20" frameWidth="61" frameHeight="56" />
+<SubTexture name="Down0001" x="114" y="0" width="38" height="48" frameX="-18" frameY="-18" frameWidth="61" frameHeight="56" />
+</TextureAtlas>

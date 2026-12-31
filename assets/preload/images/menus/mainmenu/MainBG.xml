@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="MainBG.png">
+<SubTexture name="Move0000" x="0" y="0" width="1261" height="713" frameX="0" frameY="0" frameWidth="1255" frameHeight="707" />
+<SubTexture name="Move0001" x="1261" y="0" width="1261" height="713" frameX="0" frameY="0" frameWidth="1255" frameHeight="707" />
+<SubTexture name="Move0002" x="0" y="713" width="1261" height="713" frameX="0" frameY="0" frameWidth="1255" frameHeight="707" />
+<SubTexture name="Move0003" x="1261" y="713" width="1261" height="713" frameX="0" frameY="0" frameWidth="1255" frameHeight="707" />
+<SubTexture name="Move0004" x="0" y="1426" width="1261" height="713" frameX="0" frameY="0" frameWidth="1255" frameHeight="707" />
+<SubTexture name="Move0005" x="1261" y="1426" width="1261" height="713" frameX="0" frameY="0" frameWidth="1255" frameHeight="707" />
+<SubTexture name="Move0006" x="2522" y="0" width="1261" height="713" frameX="0" frameY="0" frameWidth="1255" frameHeight="707" />
+<SubTexture name="Move0007" x="2522" y="713" width="1261" height="713" frameX="0" frameY="0" frameWidth="1255" frameHeight="707" />
+<SubTexture name="Move0008" x="2522" y="1426" width="1261" height="713" frameX="0" frameY="0" frameWidth="1255" frameHeight="707" />
+<SubTexture name="Move0009" x="0" y="2139" width="1261" height="713" frameX="0" frameY="0" frameWidth="1255" frameHeight="707" />
+</TextureAtlas>

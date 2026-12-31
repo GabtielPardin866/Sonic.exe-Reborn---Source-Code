@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="EggStage.png">
+<SubTexture name="EggStage Flame0000" x="0" y="0" width="820" height="421" frameX="0" frameY="0" frameWidth="820" frameHeight="421" />
+<SubTexture name="EggStage Flame0001" x="820" y="0" width="820" height="421" frameX="0" frameY="0" frameWidth="820" frameHeight="421" />
+<SubTexture name="EggStage Flame0002" x="0" y="421" width="820" height="421" frameX="0" frameY="0" frameWidth="820" frameHeight="421" />
+</TextureAtlas>

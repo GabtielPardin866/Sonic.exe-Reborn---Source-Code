@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Free texture packer v0.6.7 http://free-tex-packer.com
+-->
+<TextureAtlas imagePath="Static.png" width="1599" height="300">
+  <SubTexture name="Static0000" x="0" y="0"  width="533" height="300" frameX="-0" frameY="-0" frameWidth="533" frameHeight="300"/>
+  <SubTexture name="Static0001" x="533" y="0"  width="533" height="300" frameX="-0" frameY="-0" frameWidth="533" frameHeight="300"/>
+  <SubTexture name="Static0002" x="1066" y="0"  width="533" height="300" frameX="-0" frameY="-0" frameWidth="533" frameHeight="300"/>
+  <SubTexture name="Static0003" x="0" y="0"  width="533" height="300" frameX="-0" frameY="-0" frameWidth="533" frameHeight="300"/>
+  <SubTexture name="Static0004" x="533" y="0"  width="533" height="300" frameX="-0" frameY="-0" frameWidth="533" frameHeight="300"/>
+  <SubTexture name="Static0005" x="1066" y="0"  width="533" height="300" frameX="-0" frameY="-0" frameWidth="533" frameHeight="300"/>
+</TextureAtlas>

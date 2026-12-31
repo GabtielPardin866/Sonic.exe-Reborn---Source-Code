@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Sonic2011 Idle"
+		},
+		{
+			"offsets": [
+				-43,
+				43
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Sonic2011 Up"
+		},
+		{
+			"offsets": [
+				127,
+				-99
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Sonic2011 Down"
+		},
+		{
+			"offsets": [
+				191,
+				-53
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Sonic2011 Right"
+		},
+		{
+			"offsets": [
+				33,
+				-22
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Sonic2011 Left"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SonicEXE2011_Christmas",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "sonic2011-xmas",
+	"flip_x": false,
+	"healthbar_colors": [
+		30,
+		60,
+		200
+	],
+	"camera_position": [
+		-120,
+		90
+	],
+	"sing_duration": 4,
+	"scale": 0.75
+}

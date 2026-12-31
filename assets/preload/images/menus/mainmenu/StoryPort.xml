@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="StoryPort.png">
+<SubTexture name="Move0000" x="0" y="0" width="930" height="516" frameX="0" frameY="-178" frameWidth="1255" frameHeight="707" />
+<SubTexture name="Move0001" x="930" y="0" width="930" height="516" frameX="0" frameY="-178" frameWidth="1255" frameHeight="707" />
+<SubTexture name="Move0002" x="0" y="516" width="930" height="516" frameX="0" frameY="-178" frameWidth="1255" frameHeight="707" />
+</TextureAtlas>

@@ -1,0 +1,9 @@
+{
+	"directory": "Savannah of death",
+	"defaultZoom": 0.9,
+	"isPixelStage": true,
+
+       "boyfriend": [700, 30],
+       "girlfriend": [500, -147],
+       "opponent": [-130, 30]
+}

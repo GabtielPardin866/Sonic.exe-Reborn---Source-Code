@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="tailnotespla.png">
+	<!-- Created with Adobe Animate version 22.0.3.179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="note splash sparkle blue 1 instance 10000" x="0" y="0" width="220" height="214" frameX="-23" frameY="-10" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle blue 1 instance 10001" x="222" y="0" width="240" height="215" frameX="-29" frameY="-17" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle blue 1 instance 10002" x="464" y="0" width="274" height="220" frameX="-12" frameY="-14" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle blue 1 instance 10003" x="740" y="0" width="306" height="254"/>
+	<SubTexture name="note splash sparkle green 1 instance 10000" x="1048" y="0" width="220" height="214" frameX="-23" frameY="-10" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle green 1 instance 10001" x="0" y="256" width="240" height="215" frameX="-29" frameY="-17" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle green 1 instance 10002" x="242" y="256" width="274" height="220" frameX="-12" frameY="-14" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle green 1 instance 10003" x="518" y="256" width="306" height="254"/>
+	<SubTexture name="note splash sparkle purple 1 instance 10000" x="826" y="256" width="220" height="214" frameX="-23" frameY="-10" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle purple 1 instance 10001" x="1048" y="256" width="240" height="215" frameX="-29" frameY="-17" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle purple 1 instance 10002" x="0" y="512" width="274" height="220" frameX="-12" frameY="-14" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle purple 1 instance 10003" x="276" y="512" width="306" height="254"/>
+	<SubTexture name="note splash sparkle red 1 instance 10000" x="584" y="512" width="220" height="214" frameX="-23" frameY="-10" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle red 1 instance 10001" x="806" y="512" width="240" height="215" frameX="-29" frameY="-17" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle red 1 instance 10002" x="1048" y="512" width="274" height="220" frameX="-12" frameY="-14" frameWidth="306" frameHeight="254"/>
+	<SubTexture name="note splash sparkle red 1 instance 10003" x="0" y="768" width="306" height="254"/>
+</TextureAtlas>

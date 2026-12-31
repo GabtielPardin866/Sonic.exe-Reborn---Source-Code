@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				100,
+				-372
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "teaser_up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				100,
+				-406
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "teaser_right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				154,
+				-397
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "teaser_left",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-3,
+				-421
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Teaser_idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-467
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "teaser_down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				100,
+				-370
+			],
+			"anim": "Laugh",
+			"fps": 24,
+			"name": "teaser_up",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/cantrun",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "ycreee",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		88,
+		183
+	],
+	"camera_position": [
+		50,
+		440
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Bfpikelrun.png">
+<SubTexture name="Idle0000" x="481" y="496" width="168" height="126" frameX="-40" frameY="-50" frameWidth="248" frameHeight="205" />
+<SubTexture name="Idle0001" x="433" y="151" width="140" height="140" frameX="-68" frameY="-54" frameWidth="248" frameHeight="205" />
+<SubTexture name="Idle0002" x="587" y="136" width="158" height="133" frameX="-47" frameY="-61" frameWidth="248" frameHeight="205" />
+<SubTexture name="Idle0003" x="522" y="629" width="168" height="111" frameX="-40" frameY="-58" frameWidth="248" frameHeight="205" />
+<SubTexture name="Idle0004" x="0" y="629" width="168" height="126" frameX="-40" frameY="-50" frameWidth="248" frameHeight="205" />
+<SubTexture name="Idle0005" x="347" y="345" width="133" height="140" frameX="-61" frameY="-54" frameWidth="248" frameHeight="205" />
+<SubTexture name="Idle0006" x="587" y="269" width="154" height="133" frameX="-47" frameY="-61" frameWidth="248" frameHeight="205" />
+<SubTexture name="Idle0007" x="784" y="0" width="168" height="111" frameX="-40" frameY="-58" frameWidth="248" frameHeight="205" />
+<SubTexture name="Left0000" x="0" y="496" width="183" height="133" frameX="-25" frameY="-43" frameWidth="248" frameHeight="205" />
+<SubTexture name="Left0001" x="173" y="183" width="147" height="151" frameX="-29" frameY="-43" frameWidth="248" frameHeight="205" />
+<SubTexture name="Left0002" x="433" y="0" width="154" height="151" frameX="-47" frameY="-43" frameWidth="248" frameHeight="205" />
+<SubTexture name="Left0003" x="168" y="629" width="168" height="126" frameX="-40" frameY="-43" frameWidth="248" frameHeight="205" />
+<SubTexture name="Down0000" x="784" y="111" width="168" height="111" frameX="-40" frameY="-65" frameWidth="248" frameHeight="205" />
+<SubTexture name="Down0001" x="337" y="496" width="144" height="129" frameX="-61" frameY="-65" frameWidth="248" frameHeight="205" />
+<SubTexture name="Down0002" x="183" y="496" width="154" height="133" frameX="-47" frameY="-61" frameWidth="248" frameHeight="205" />
+<SubTexture name="Down0003" x="784" y="222" width="168" height="104" frameX="-40" frameY="-65" frameWidth="248" frameHeight="205" />
+<SubTexture name="Up0000" x="111" y="0" width="168" height="169" frameX="-40" frameY="-7" frameWidth="248" frameHeight="205" />
+<SubTexture name="Up0001" x="0" y="0" width="111" height="183" frameX="-65" frameY="-11" frameWidth="248" frameHeight="205" />
+<SubTexture name="Up0002" x="279" y="0" width="154" height="165" frameX="-47" frameY="-29" frameWidth="248" frameHeight="205" />
+<SubTexture name="Up0003" x="179" y="345" width="168" height="144" frameX="-40" frameY="-25" frameWidth="248" frameHeight="205" />
+<SubTexture name="Right0000" x="587" y="0" width="197" height="136" frameX="-40" frameY="-40" frameWidth="248" frameHeight="205" />
+<SubTexture name="Right0001" x="0" y="183" width="173" height="162" frameX="-68" frameY="-32" frameWidth="248" frameHeight="205" />
+<SubTexture name="Right0002" x="0" y="345" width="179" height="151" frameX="-47" frameY="-43" frameWidth="248" frameHeight="205" />
+<SubTexture name="Right0003" x="336" y="629" width="186" height="126" frameX="-40" frameY="-43" frameWidth="248" frameHeight="205" />
+</TextureAtlas>

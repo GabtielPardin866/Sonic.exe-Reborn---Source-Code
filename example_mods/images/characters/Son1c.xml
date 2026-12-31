@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Son1c.png">
+<SubTexture name="Idle0000" x="0" y="49" width="34" height="44" frameX="-15" frameY="-34" frameWidth="57" frameHeight="72" />
+<SubTexture name="Idle0001" x="164" y="0" width="34" height="41" frameX="-16" frameY="-37" frameWidth="57" frameHeight="72" />
+<SubTexture name="Idle0002" x="104" y="93" width="33" height="42" frameX="-16" frameY="-36" frameWidth="57" frameHeight="72" />
+<SubTexture name="Idle0003" x="0" y="93" width="34" height="43" frameX="-15" frameY="-35" frameWidth="57" frameHeight="72" />
+<SubTexture name="Down0000" x="0" y="136" width="36" height="40" frameX="-16" frameY="-17" frameWidth="59" frameHeight="51" />
+<SubTexture name="Down0001" x="164" y="41" width="33" height="37" frameX="-16" frameY="-20" frameWidth="59" frameHeight="51" />
+<SubTexture name="Down0002" x="36" y="136" width="35" height="39" frameX="-16" frameY="-18" frameWidth="59" frameHeight="51" />
+<SubTexture name="Left0000" x="34" y="49" width="35" height="44" frameX="-14" frameY="-16" frameWidth="57" frameHeight="72" />
+<SubTexture name="Left0001" x="34" y="93" width="37" height="43" frameX="-12" frameY="-17" frameWidth="57" frameHeight="72" />
+<SubTexture name="Left0002" x="96" y="0" width="36" height="44" frameX="-13" frameY="-16" frameWidth="57" frameHeight="72" />
+<SubTexture name="Right0000" x="96" y="44" width="33" height="44" frameX="-15" frameY="-16" frameWidth="57" frameHeight="72" />
+<SubTexture name="Right0001" x="71" y="93" width="33" height="43" frameX="-17" frameY="-17" frameWidth="57" frameHeight="72" />
+<SubTexture name="Right0002" x="132" y="0" width="32" height="44" frameX="-16" frameY="-16" frameWidth="57" frameHeight="72" />
+<SubTexture name="Up0000" x="64" y="0" width="32" height="47" frameX="-15" frameY="-15" frameWidth="57" frameHeight="72" />
+<SubTexture name="Up0001" x="0" y="0" width="32" height="49" frameX="-16" frameY="-13" frameWidth="57" frameHeight="72" />
+<SubTexture name="Up0002" x="32" y="0" width="32" height="48" frameX="-16" frameY="-14" frameWidth="57" frameHeight="72" />
+</TextureAtlas>

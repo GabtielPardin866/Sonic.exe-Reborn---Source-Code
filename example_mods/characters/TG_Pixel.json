@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				2,
+				-4
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Sonic_EXE_Pixel Sonic_EXE_Pixel NOTE DOWN"
+		},
+		{
+			"offsets": [
+				21,
+				-3
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Sonic_EXE_Pixel Sonic_EXE_Pixel NOTE LEFT"
+		},
+		{
+			"offsets": [
+				-27,
+				2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Sonic_EXE_Pixel NOTE UP"
+		},
+		{
+			"offsets": [
+				-18,
+				2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Sonic_EXE_Pixel NOTE RIGHT"
+		},
+		{
+			"offsets": [
+				2,
+				2
+			],
+			"indices": [],
+			"fps": 6,
+			"anim": "idle",
+			"loop": true,
+			"name": "Sonic_EXE_Pixel idle"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/tg_Pixel",
+	"position": [
+		77,
+		400
+	],
+	"healthicon": "tails_Pixel",
+	"flip_x": true,
+	"healthbar_colors": [
+		180,
+		108,
+		72
+	],
+	"camera_position": [
+		240,
+		-110
+	],
+	"sing_duration": 6.1,
+	"scale": 5,
+	"_editor_isPlayer": true
+}

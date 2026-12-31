@@ -1,0 +1,111 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				180,
+				-40
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "YcrLEFT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				90,
+				-120
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "YcrDOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				90,
+				70
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "YcrUP",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-100,
+				-90
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "YcrRIGHT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				193,
+				263
+			],
+			"anim": "Grah!",
+			"fps": 24,
+			"name": "YcrAHH",
+			"indices": []
+		},
+		{
+			"offsets": [
+				4,
+				20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "laugh",
+			"indices": [],
+			"name": "YcrLAUGH"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				192,
+				260
+			],
+			"anim": "scream",
+			"fps": 24,
+			"name": "YcrAHH",
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				-31
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "YcrIDLE"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SonicYCRV2",
+	"position": [
+		80,
+		270
+	],
+	"healthicon": "ycr",
+	"flip_x": false,
+	"healthbar_colors": [
+		22,
+		13,
+		135
+	],
+	"camera_position": [
+		-180,
+		-50
+	],
+	"sing_duration": 6.1,
+	"scale": 0.9
+}
